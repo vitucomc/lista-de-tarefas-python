@@ -7,4 +7,4 @@ Funcionalidades:
 - Menu interativo no terminal
 
 Tecnologias:
-- Python
+- Python"# lista-de-tarefas-python" 
